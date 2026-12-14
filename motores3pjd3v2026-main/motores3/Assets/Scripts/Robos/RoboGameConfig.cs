@@ -20,7 +20,7 @@ public class RoboGameConfig : ScriptableObject
 
     [Header("Nomes das cenas")]
     public string selectionScene = "SelecaoRobos";
-    public string arenaScene = "Arena_Robos";
+    public string arenaScene = "Arena";
     public string guiScene = "GUI_Arena";
     public string victoryScene = "Vitoria";
 
